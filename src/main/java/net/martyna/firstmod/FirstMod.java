@@ -1,7 +1,7 @@
 package net.martyna.firstmod;
 
 import net.fabricmc.api.ModInitializer;
-import item.ModItems;
+import net.martyna.firstmod.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
